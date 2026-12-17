@@ -1,6 +1,6 @@
 
 const prefix="paintmatch:"+new URL(self.registration.scope).pathname+":";
-const cacheName=prefix+"da0a610e40c05947";
+const cacheName=prefix+"b359123836752567";
 const files=["icon-192.png","icon-512.png","index.html","manifest.webmanifest"];
 self.addEventListener("install",event=>event.waitUntil((async()=>{
  const cache=await caches.open(cacheName);
